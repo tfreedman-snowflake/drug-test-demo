@@ -1,0 +1,141 @@
+# Drug Test Panel Reference List
+
+## Natural and Semi-Synthetic Opioids
+- Codeine
+- Morphine
+- Hydrocodone
+- Norhydrocodone
+- Hydromorphone
+- Oxycodone
+- Noroxycodone
+- Oxymorphone
+- Buprenorphine
+- Norbuprenorphine
+
+## Synthetic Opioids
+- Fentanyl
+- Norfentanyl
+- Methadone
+- EDDP (Methadone metabolite)
+- Tramadol
+- O-desmethyl-tramadol
+- N-desmethyl-tramadol
+- Tapentadol
+- Meperidine
+- Normeperidine
+
+## Benzodiazepines
+- Alpha-Hydroxyalprazolam
+- 7-Amino-Clonazepam
+- Lorazepam
+- Nordiazepam
+- Temazepam
+- Oxazepam
+
+## Stimulants
+- Amphetamine
+- Methylphenidate
+- Ritalinic Acid
+
+## SSRIs / SNRIs
+- Citalopram/Escitalopram
+- N-Desmethylcitalopram/ N-Desmethylescitalopram
+- Hydroxybupropion
+- Duloxetine
+- Fluoxetine
+- Norfluoxetine
+- Paroxetine
+- Sertraline
+- Trazodone
+- Venlafaxine
+- Desmethylvenlafaxine
+
+## Antipsychotics
+- Aripiprazole
+- OPC-3373
+- Clozapine
+- N-desmethylclozapine
+- Haloperidol
+- Haloperidol metabolite
+- Olanzapine
+- Quetiapine
+- Norquetiapine
+- Risperidone
+- Hydroxyrisperidone
+
+## Other Medications
+- Gabapentin
+- Pregabalin
+- Lamotrigine
+- Ketamine
+- Norketamine
+- Naltrexone
+- Naltrexol (Naltrexone metabolite)
+- Naloxone
+- cZolpidem (Zolpidem metabolite)
+- Carisoprodol
+- Meprobamate
+- Pentobarbital
+- Phenobarbital
+- Secobarbital
+- Butalbital
+- Amitriptyline
+- Nortriptyline
+- Imipramine
+- Desipramine
+- Cyclobenzaprine
+- Dextromethorphan
+- Levorphanol/ Dextrorphan
+- Phentermine
+
+## Illicit Substances
+- Methamphetamine
+- Cocaine metabolite
+- cTHC (Marijuana metabolite)
+- MDMA
+- 6-MAM (Heroin metabolite)
+- Phencyclidine
+
+## Fentanyl Analogues
+- Acetyl fentanyl
+- Acetyl norfentanyl
+- Acryl fentanyl
+- Carfentanil
+- Para-fluorofentanyl
+
+## Illicit Synthetic Opioids
+- 2-methyl AP-237
+- Brorphine
+- Metonitazene
+
+## Illicit Benzodiazepines
+- 8-aminoclonazolam
+- Etizolam
+- Alpha-hydroxyetizolam
+- Flualprazolam
+- Flubromazolam
+
+## Synthetic Cannabinoids (Spice)
+- 4F-MDMB-BUTICA
+- 5F-ADB-M7
+- 5F-MDMB-PICA
+- AB-FUBINACA-M3
+- ADB-4en-PINACA
+- ADB-BUTINACA
+- MDMB-4en-PINACA
+- MDMB-4en-PINACA-BA
+- MDMB-BUTINACA
+
+## Cathinones (Bath Salts)
+- Eutylone
+- Methylone
+
+## Novel Psychoactive Substances
+- Xylazine
+- 4-hydroxy Xylazine
+
+## Recreational Substances
+- Mitragynine (Kratom alkaloid)
+- 7-OH-Mitragynine (Kratom alkaloid)
+- Ethyl Glucuronide
+- Ethyl Sulfate
